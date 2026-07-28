@@ -155,11 +155,15 @@ Passionate about building modern applications, exploring Artificial Intelligence
 
 # 🎵 Spotify
 
-<p align="center">
+<div align="center">
 
-<img src="https://spotify-github-profile.vercel.app/api/view?uid=31lrtemw3hqthijoc5cirxw3r67u&cover_image=true&theme=novatorem"/>
+<a href="https://open.spotify.com/user/31lrtemw3hqthijoc5cirxw3r67u">
+<img src="https://img.shields.io/badge/🎧%20Follow%20me%20on%20Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white"/>
+</a>
 
-</p>
+<br><br>
+
+<i>Music fuels my creativity while coding.</i> 🎶
 
 ---
 
