@@ -157,7 +157,7 @@ Passionate about building modern applications, exploring Artificial Intelligence
 
 <p align="center">
 
-<img src="https://spotify-github-profile.vercel.app/api/view?uid=YOUR_SPOTIFY_USERNAME&cover_image=true&theme=novatorem"/>
+<img src="https://open.spotify.com/user/31lrtemw3hqthijoc5cirxw3r67u?si=1Ep_saelQvSMW7U-xrAdzg&utm_source=copy-link&cover_image=true&theme=novatorem"/>
 
 </p>
 
