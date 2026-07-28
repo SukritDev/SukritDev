@@ -127,7 +127,7 @@ Passionate about building modern applications, exploring Artificial Intelligence
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=SukritDev&theme=tokyonight&no-frame=true&row=1&column=7"/>
+<img src="https://github-profile-trophy.vercel.app/?username=SukritDev&theme=tokyonight&margin-w=15&margin-h=15&no-frame=true"/>
 
 </p>
 
